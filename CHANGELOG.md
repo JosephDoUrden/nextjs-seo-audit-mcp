@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/JosephDoUrden/nextjs-seo-audit-mcp/compare/nextjs-seo-audit-mcp-v0.1.2...nextjs-seo-audit-mcp-v0.1.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn, hono and fast-xml-parser for security advisories ([#18](https://github.com/JosephDoUrden/nextjs-seo-audit-mcp/issues/18)) ([5e2dad1](https://github.com/JosephDoUrden/nextjs-seo-audit-mcp/commit/5e2dad1804632ee4408c4a87ba99b816ed431b57))
+
 ## [0.1.2](https://github.com/JosephDoUrden/nextjs-seo-audit-mcp/compare/nextjs-seo-audit-mcp-v0.1.1...nextjs-seo-audit-mcp-v0.1.2) (2026-11-01)
 
 
